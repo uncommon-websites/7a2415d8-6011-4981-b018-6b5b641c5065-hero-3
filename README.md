@@ -1,0 +1,2 @@
+# 7a2415d8-6011-4981-b018-6b5b641c5065-hero-3
+Hero section variant 3 for 7a2415d8-6011-4981-b018-6b5b641c5065
